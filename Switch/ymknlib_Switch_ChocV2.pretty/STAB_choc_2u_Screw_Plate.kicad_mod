@@ -1,0 +1,302 @@
+(footprint "STAB_choc_2u_Screw_Plate"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "Choc v2 2u stabilizer plate cutout, PCB mount (screw-in). Cutout geometry from Salicylic-acid3/KiCAD_FootPrint Choc_v2_Stab_2u_Form (kbd_SW_Hole.pretty), unmodified. Frame and marks inherited from STAB_choc_2u_Screw.")
+	(property "Reference" "REF**"
+		(at 0 -2.75 180)
+		(layer "Dwgs.User")
+		(hide yes)
+		(uuid "e7942ecd-cf68-423f-977c-6896288923cd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "STAB_choc_2u_Screw_Plate"
+		(at 0 6.5 180)
+		(layer "Cmts.User")
+		(hide yes)
+		(uuid "e634d0b7-b434-445a-99d4-b55ced84b577")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f6b761ca-9326-4920-9e03-8bc6a8004f97")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b2f413a7-3284-4d00-b197-5519c0d4a6fd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9c22f9e5-d9e4-4327-8e18-a4f139a49e20")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(fp_line
+		(start -8 8.24)
+		(end 8 8.24)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "6e774016-0af7-4712-b180-9fecd9f1879c")
+	)
+	(fp_line
+		(start -14.9 -6.2)
+		(end -14.9 3.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "f55a7ebb-2984-4a6a-8672-55aaec4f437c")
+	)
+	(fp_line
+		(start -14.9 3.75)
+		(end -8.9 3.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "665cecad-0e1e-468a-969e-89abdbf161bd")
+	)
+	(fp_line
+		(start -8.9 3.75)
+		(end -8.9 -6.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "8c646959-5597-4f64-8bd2-59a84f43c078")
+	)
+	(fp_line
+		(start 8.9 -6.2)
+		(end 8.9 3.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "e5ccbbc9-68f6-468a-ac1d-3b0f36ae40a5")
+	)
+	(fp_line
+		(start 8.9 3.75)
+		(end 14.9 3.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "fefc4279-d9ec-493f-8bc0-252b44d93dfe")
+	)
+	(fp_line
+		(start 14.9 3.75)
+		(end 14.9 -6.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "6c93b9ee-1c20-44e5-97e9-4ee52193a777")
+	)
+	(fp_arc
+		(start -14.9 -6.2)
+		(mid -11.9 -9.200013)
+		(end -8.9 -6.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "b72ec49c-e33e-4b2e-864d-3d1ef02e8492")
+	)
+	(fp_arc
+		(start 8.9 -6.2)
+		(mid 11.9 -9.200013)
+		(end 14.9 -6.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "d8156432-1af2-44ca-ae43-c409df450827")
+	)
+	(fp_circle
+		(center -11.9 9.9)
+		(end -10.3 9.9)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill none)
+		(layer "Edge.Cuts")
+		(uuid "38758069-1cce-4f31-b3a8-6d554815f2c6")
+	)
+	(fp_circle
+		(center 11.9 9.9)
+		(end 13.5 9.9)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill none)
+		(layer "Edge.Cuts")
+		(uuid "ef203118-1ed4-4eb3-af1d-77ee0ebf77d8")
+	)
+	(fp_line
+		(start -19.05 -9.525)
+		(end -19.05 9.525)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1cf08ef4-dbe6-40ec-b6a9-87cadcbadc6e")
+	)
+	(fp_line
+		(start -19.05 9.525)
+		(end 19.05 9.525)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "58d444a7-7867-4581-ab29-5846f4ec03d1")
+	)
+	(fp_line
+		(start -7 -7)
+		(end -6 -7)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a524f28b-e90b-4071-b4c1-40842ac8314d")
+	)
+	(fp_line
+		(start -7 -6)
+		(end -7 -7)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "82085593-9e58-4832-8129-3b61bb37ff3a")
+	)
+	(fp_line
+		(start -7 7)
+		(end -7 6)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "14f98546-a3cf-4ffe-aba2-77ee386f9ce0")
+	)
+	(fp_line
+		(start -6 7)
+		(end -7 7)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cd1d1293-ed1f-46e5-a374-1282db12e85f")
+	)
+	(fp_line
+		(start 6 -7)
+		(end 7 -7)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fcd2b8f2-4402-4646-bb10-de1a701dd3e1")
+	)
+	(fp_line
+		(start 7 -7)
+		(end 7 -6)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "939bcf31-3ece-4723-8ca7-58996600e4a3")
+	)
+	(fp_line
+		(start 7 6)
+		(end 7 7)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4f3ba7c8-1694-4464-b061-6c167ce570f6")
+	)
+	(fp_line
+		(start 7 7)
+		(end 6 7)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4ede2d23-ce5c-4079-8afb-ba72eb542854")
+	)
+	(fp_line
+		(start 19.05 -9.525)
+		(end -19.05 -9.525)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4e6787ab-29c6-4a02-8b38-627c24379789")
+	)
+	(fp_line
+		(start 19.05 9.525)
+		(end 19.05 -9.525)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "022d6fd1-c57c-47fa-b004-43db4e73954c")
+	)
+)
