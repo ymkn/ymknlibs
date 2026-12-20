@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "8.0")
 	(layer "F.Cu")
-	(descr "Choc v2 2u stabilizer plate cutout, PCB mount (screw-in). Cutout geometry from Salicylic-acid3/KiCAD_FootPrint Choc_v2_Stab_2u_Form (kbd_SW_Hole.pretty), unmodified. Frame and marks inherited from STAB_choc_2u_Screw.")
+	(descr "Choc v2 2u stabilizer plate cutout, PCB mount (screw-in). Cutout geometry from Salicylic-acid3/KiCAD_FootPrint Choc_v2_Stab_2u_Form (kbd_SW_Hole.pretty). Deviation: slot top corners filleted R0.5, matching the STAB_choc_2u_Screw housing slot corner radius (the Form has sharp corners there). Frame and marks inherited from STAB_choc_2u_Screw.")
 	(property "Reference" "REF**"
 		(at 0 -2.75 180)
 		(layer "Dwgs.User")
@@ -77,63 +77,107 @@
 	)
 	(fp_line
 		(start -14.9 -6.2)
-		(end -14.9 3.75)
+		(end -14.9 3.25)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "f55a7ebb-2984-4a6a-8672-55aaec4f437c")
+		(uuid "3d530f5c-f10c-45e0-a520-e96de306c909")
 	)
-	(fp_line
-		(start -14.9 3.75)
-		(end -8.9 3.75)
+	(fp_arc
+		(start -14.9 3.25)
+		(mid -14.753553 3.603553)
+		(end -14.4 3.75)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "665cecad-0e1e-468a-969e-89abdbf161bd")
+		(uuid "e5287218-a75f-447d-89f6-a21f526f1d8d")
 	)
 	(fp_line
-		(start -8.9 3.75)
+		(start -14.4 3.75)
+		(end -9.4 3.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "4fe2fc9a-e172-4cb0-bfa6-1ee48401b2f3")
+	)
+	(fp_arc
+		(start -9.4 3.75)
+		(mid -9.046447 3.603553)
+		(end -8.9 3.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "0237cc2b-9077-4467-9a23-5833f130cbfa")
+	)
+	(fp_line
+		(start -8.9 3.25)
 		(end -8.9 -6.2)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "8c646959-5597-4f64-8bd2-59a84f43c078")
+		(uuid "7011de9a-28e3-4505-8d35-e48bde0ae6af")
 	)
 	(fp_line
 		(start 8.9 -6.2)
-		(end 8.9 3.75)
+		(end 8.9 3.25)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "e5ccbbc9-68f6-468a-ac1d-3b0f36ae40a5")
+		(uuid "eafeae32-87a8-429d-bb75-56afbfe33cee")
 	)
-	(fp_line
-		(start 8.9 3.75)
-		(end 14.9 3.75)
+	(fp_arc
+		(start 8.9 3.25)
+		(mid 9.046447 3.603553)
+		(end 9.4 3.75)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "fefc4279-d9ec-493f-8bc0-252b44d93dfe")
+		(uuid "591fc775-2c36-4a08-9dab-a5f96952f3b0")
 	)
 	(fp_line
-		(start 14.9 3.75)
+		(start 9.4 3.75)
+		(end 14.4 3.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "ff9735fd-7216-4861-bfca-38cdd36eab23")
+	)
+	(fp_arc
+		(start 14.4 3.75)
+		(mid 14.753553 3.603553)
+		(end 14.9 3.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "f062d60e-fca9-48c8-957a-2d762348e384")
+	)
+	(fp_line
+		(start 14.9 3.25)
 		(end 14.9 -6.2)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "6c93b9ee-1c20-44e5-97e9-4ee52193a777")
+		(uuid "b62e512d-f736-4917-a758-f02872daa75c")
 	)
 	(fp_arc
 		(start -14.9 -6.2)
